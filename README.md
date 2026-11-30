@@ -215,7 +215,7 @@ The term was coined by Eric Evans in his book of the same title.
 
 ### .NET (C#/F#)
 
-* [Modular Monolith](https://github.com/kgrzybek/modular-monolith-with-ddd) ⭐ 14,159 | 🐛 68 | 🌐 C# | 📅 2024-06-04 - Full Modular Monolith .NET application with Domain-Driven Design approach.
+* [Modular Monolith](https://github.com/kgrzybek/modular-monolith-with-ddd) ⭐ 14,161 | 🐛 68 | 🌐 C# | 📅 2024-06-04 - Full Modular Monolith .NET application with Domain-Driven Design approach.
 * [eShopOnWeb](https://github.com/dotnet-architecture/eShopOnWeb) ⚠️ Archived - Full ASP.NET Core 3.1 reference application from Microsoft showing monolithic deployment architecture
 * [Equinox Project](https://github.com/EduardoPires/EquinoxProject) ⭐ 6,785 | 🐛 6 | 🌐 C# | 📅 2026-04-14 - Full ASP.NET Core 3.1 application with Clean Architecture, DDD, CQRS and Event Sourcing concepts
 * [Event Sourcing .NET](https://github.com/oskardudycz/EventSourcing.NetCore) ⭐ 3,687 | 🐛 24 | 🌐 C# | 📅 2026-11-21 - samples and resources about Event Sourcing and CQRS in .NET. Contains also a self-paced kit of how to built own Event Store
@@ -232,7 +232,7 @@ The term was coined by Eric Evans in his book of the same title.
 * [Better code with DDD building blocks](https://github.com/asc-lab/better-code-with-ddd) ⭐ 320 | 🐛 0 | 🌐 C# | 📅 2026-04-30 - solution presents usage of DDD tactical patterns to achieve better readability and expressiveness of the code. Applying DDD patterns together with ubiquitous language closes the gap between language spoken by experts and the team and language used in the code.
 * [eShopOnContainersDDD](https://github.com/volak/eShopOnContainersDDD) ⭐ 318 | 🐛 30 | 🌐 C# | 📅 2023-03-04 - eShop fullstack example featuring catalog, basket, checkout, and order bounded contexts
 * [TodoMVC-DDD-CQRS-EventSourcing](https://github.com/volak/TodoMVC-DDD-CQRS-EventSourcing) ⭐ 257 | 🐛 2 | 🌐 C# | 📅 2023-01-08 - Implementation of basic Todo app via tastejs/todomvc in C#/Typescript with eventsourcing, cqrs, and domain driven design
-* [EventFlow.Example](https://github.com/OKTAYKIR/EventFlow.Example) ⭐ 203 | 🐛 2 | 🌐 C# | 📅 2023-03-03 - DDD, CQRS, and Event-Sourcing example and contains following technology stack: [EventFlow](https://github.com/eventflow/EventFlow) ⭐ 2,565 | 🐛 13 | 🌐 C# | 📅 2026-10-04, [EventStore](https://eventstore.com), [RabbitMQ](https://www.rabbitmq.com), [MongoDB](https://www.mongodb.com), [PostgreSQL](https://www.postgresql.org), [Docker](https://www.docker.com)
+* [EventFlow.Example](https://github.com/OKTAYKIR/EventFlow.Example) ⭐ 203 | 🐛 2 | 🌐 C# | 📅 2023-03-03 - DDD, CQRS, and Event-Sourcing example and contains following technology stack: [EventFlow](https://github.com/eventflow/EventFlow) ⭐ 2,566 | 🐛 13 | 🌐 C# | 📅 2026-10-04, [EventStore](https://eventstore.com), [RabbitMQ](https://www.rabbitmq.com), [MongoDB](https://www.mongodb.com), [PostgreSQL](https://www.postgresql.org), [Docker](https://www.docker.com)
 * [DDDInventoryItemFSharp](https://github.com/eulerfx/DDDInventoryItemFSharp) ⭐ 187 | 🐛 4 | 🌐 JavaScript | 📅 2021-03-02 - An idiomatic F# implementation of Domain-Driven Design
 * [DDDSkeletonNet](https://github.com/andras-nemes/DDDSkeletonNet) ⭐ 178 | 🐛 0 | 🌐 C# | 📅 2014-03-31 (C#) - a .NET skeleton project to introduce the concepts of Domain Driven Design and loosely coupled layers.
 * [NLayerAppV3](https://github.com/cesarcastrocuba/nlayerappv3) ⭐ 154 | 🐛 2 | 🌐 C# | 📅 2018-08-23 (.Net Core Preview 2) - a N-Layered Architecture Sample Project.
@@ -241,7 +241,7 @@ The term was coined by Eric Evans in his book of the same title.
 * [FsUno](https://github.com/thinkbeforecoding/FsUno) ⚠️ Archived - Event sourcing implementation sample in F#.
 * [Simple CQRS in F#](https://github.com/thinkbeforecoding/m-r) ⚠️ Archived - Greg Young's SimpleCQRS in F#.
 * [Scritchy](https://github.com/ToJans/Scritchy) ⭐ 66 | 🐛 8 | 🌐 C# | 📅 2023-05-31 - CQRS without the Plumbing, [video](http://www.youtube.com/watch?v=5DKTFZD3hu8).
-* [AppointMe](https://github.com/bravodev-hub/appointme) ⭐ 50 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-22 - A production-grade SaaS template on .NET 10, React, modular monolith, vertical slices, multitenancy, CQRS, DDD, event-driven architecture, durable messaging (outbox).
+* [AppointMe](https://github.com/bravodev-hub/appointme) ⭐ 50 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29 - A production-grade SaaS template on .NET 10, React, modular monolith, vertical slices, multitenancy, CQRS, DDD, event-driven architecture, durable messaging (outbox).
 * [EmailMaker](https://github.com/xhafan/emailmaker) ⭐ 13 | 🐛 12 | 🌐 C# | 📅 2025-05-26 - Email marketing ASP.NET Core MVC and ASP.NET MVC demo app demonstrating [CoreDdd](https://github.com/xhafan/coreddd) ⭐ 72 | 🐛 20 | 🌐 C# | 📅 2026-04-08 usage
 * [LexiQuest-Modular-DDD](https://github.com/ryletko/LexiQuest-Modular-DDD) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2026-11-14 - Modular application built with Clean Architecture and DDD principles which is ready to quickly get splitted into microserves.
 * [Photostock CQRS-DDD Example](https://github.com/mr0zek/Photostock) ⭐ 7 | 🐛 1 | 🌐 C# | 📅 2021-12-20
@@ -260,14 +260,14 @@ The term was coined by Eric Evans in his book of the same title.
 
 ### JavaScript / TypeScript
 
-* [Over-engineered ToDo app](https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda) ⭐ 1,452 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-14 - Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event Driven Architecture (EDA), Behaviour Driven Development (BDD) using TypeScript and NestJS generated using the [Bitloops Language (BL)](https://github.com/bitloops/bitloops-language) ⭐ 352 | 🐛 77 | 🌐 TypeScript | 📅 2026-11-04.
+* [Over-engineered ToDo app](https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda) ⭐ 1,453 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-14 - Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event Driven Architecture (EDA), Behaviour Driven Development (BDD) using TypeScript and NestJS generated using the [Bitloops Language (BL)](https://github.com/bitloops/bitloops-language) ⭐ 352 | 🐛 77 | 🌐 TypeScript | 📅 2026-11-04.
 * [Booster framework examples](https://github.com/boostercloud/booster/tree/master/docs/examples) ⭐ 447 | 🐛 289 | 🌐 TypeScript | 📅 2026-11-13 Example applications built with Booster Framework.
 * [`txob`](https://github.com/osbytes/txob) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Transactional outbox event processor with Postgres and MongoDB native plugins — at-least-once delivery, near-realtime wakeup signals, graceful shutdown, and horizontal scalability.
 * [wolkenkit Sample Applications](https://docs.wolkenkit.io/latest/media/sample-applications/wolkenkit-boards/) - A collection of DDD sample applications, such as TodoMVC, a geocaching app, collaborative boards etc.
 
 ### JVM languages
 
-* [DDD By Examples - Library](https://github.com/ddd-by-examples/library) ⭐ 6,075 | 🐛 18 | 🌐 Java | 📅 2026-09-17 - sample project of a library driven by real business requirements. Modular monolith implemented with the help od DDD, BDD, EventStorming, Example Mapping, CQRS, and more.
+* [DDD By Examples - Library](https://github.com/ddd-by-examples/library) ⭐ 6,076 | 🐛 18 | 🌐 Java | 📅 2026-09-17 - sample project of a library driven by real business requirements. Modular monolith implemented with the help od DDD, BDD, EventStorming, Example Mapping, CQRS, and more.
 * [DDDSample](https://github.com/citerus/dddsample-core) ⭐ 5,289 | 🐛 33 | 🌐 Java | 📅 2025-06-02 - Sample DDD project using Spring Boot (originally hosted in <http://dddsample.sourceforge.net/>)
 * [IDDD Samples](https://github.com/VaughnVernon/IDDD_Samples) ⭐ 3,948 | 🐛 36 | 🌐 Java | 📅 2023-09-09 - These are the sample Bounded Contexts from the book "Implementing Domain-Driven Design" by Vaughn Vernon.
 * [DDD Leaven](https://github.com/BottegaIT/ddd-leaven-v2) ⭐ 882 | 🐛 2 | 🌐 Java | 📅 2023-12-17 - DDD-CQRS sample v2.0 project that helps you with starting out advanced domain modeling using Spring, JPA and testing.
@@ -304,11 +304,11 @@ The term was coined by Eric Evans in his book of the same title.
 
 ### .NET
 
-* [MediatR](https://github.com/jbogard/MediatR) ⭐ 11,852 | 🐛 0 | 🌐 C# | 📅 2026-11-12 - Supports request/response, commands, queries, notifications and events, synchronous and async with intelligent dispatching via C# generic variance.
+* [MediatR](https://github.com/jbogard/MediatR) ⭐ 11,851 | 🐛 0 | 🌐 C# | 📅 2026-11-12 - Supports request/response, commands, queries, notifications and events, synchronous and async with intelligent dispatching via C# generic variance.
 * [MassTransit](https://github.com/MassTransit/MassTransit) ⭐ 7,813 | 🐛 1 | 🌐 C# | 📅 2026-10-21 - Distributed Application Framework for .NET.
-* [Marten](https://github.com/JasperFx/marten) ⭐ 3,471 | 🐛 11 | 🌐 C# | 📅 2026-11-24 - Postgresql as a Document Database and Event Store for .Net Applications.
-* [EventFlow](https://github.com/eventflow/EventFlow) ⭐ 2,565 | 🐛 13 | 🌐 C# | 📅 2026-10-04 - Async/await first CQRS+ES and DDD framework for .NET <http://geteventflow.net/>.
-* [NServiceBus](https://github.com/Particular/NServiceBus) ⭐ 2,168 | 🐛 293 | 🌐 C# | 📅 2026-11-27 - Service bus for .NET.
+* [Marten](https://github.com/JasperFx/marten) ⭐ 3,471 | 🐛 11 | 🌐 C# | 📅 2026-11-29 - Postgresql as a Document Database and Event Store for .Net Applications.
+* [EventFlow](https://github.com/eventflow/EventFlow) ⭐ 2,566 | 🐛 13 | 🌐 C# | 📅 2026-10-04 - Async/await first CQRS+ES and DDD framework for .NET <http://geteventflow.net/>.
+* [NServiceBus](https://github.com/Particular/NServiceBus) ⭐ 2,168 | 🐛 291 | 🌐 C# | 📅 2026-11-30 - Service bus for .NET.
 * [NEventStore](https://github.com/NEventStore/NEventStore) ⭐ 1,613 | 🐛 21 | 🌐 C# | 📅 2026-11-18 - A persistence library used to abstract different storage implementations when using event sourcing as storage mechanism.
 * [shriek-fx](https://github.com/ElderJames/shriek-fx) ⚠️ Archived - An simple,elegant and useful Domain-Driven Design and CQRS framework developed using .NET Core 2.0.
 * [Aggregates.NET](https://github.com/volak/Aggregates.NET) ⭐ 446 | 🐛 7 | 🌐 C# | 📅 2025-05-30 - .NET event sourced domain driven design model via NServicebus and GetEventStore.
@@ -353,7 +353,7 @@ The term was coined by Eric Evans in his book of the same title.
 
 ### JavaScript / TypeScript
 
-* [Node API Boilerplate](https://github.com/talyssonoc/node-api-boilerplate) ⭐ 3,358 | 🐛 18 | 🌐 TypeScript | 📅 2023-03-04 - NodeJS web API boilerplate for DDD and Clean Architecture applications.
+* [Node API Boilerplate](https://github.com/talyssonoc/node-api-boilerplate) ⭐ 3,357 | 🐛 18 | 🌐 TypeScript | 📅 2023-03-04 - NodeJS web API boilerplate for DDD and Clean Architecture applications.
 * [Bitloops Language (BL)](https://github.com/bitloops/bitloops-language) ⭐ 352 | 🐛 77 | 🌐 TypeScript | 📅 2026-11-04 - Open-source, 4th-generation, transpiled programming language that helps you write clean code, well-designed systems, and build high-quality software that is testable, auditable and maintainable using DDD and Hexagonal Architecture.
 * [nestjs-hexagonal](https://github.com/Softtor/nestjs-hexagonal) ⭐ 5 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-16 - Claude Code plugin for building NestJS bounded contexts with Hexagonal Architecture, DDD, CQRS, and event-driven patterns.
 * [cqrs.js](http://cqrs.js.org) - CQRS implementations in node.js.  Includes [node-eventstore](https://github.com/adrai/node-eventstore) ⚠️ Archived, [node-cqrs-domain](https://github.com/adrai/node-cqrs-domain), [node-eventdenormalizer](https://github.com/adrai/node-cqrs-eventdenormalizer), [node-cqrs-saga](https://github.com/adrai/node-cqrs-saga).
@@ -364,7 +364,7 @@ The term was coined by Eric Evans in his book of the same title.
 
 * [DDDplus framework](https://github.com/funkygao/cp-ddd-framework) ⭐ 1,155 | 🐛 4 | 🌐 Java | 📅 2025-12-19 - A lightweight flexible development framework for complex business architecture based on DDD.
 * [akka-ddd](https://github.com/pawelkaczor/akka-ddd) ⭐ 359 | 🐛 5 | 🌐 Scala | 📅 2025-06-01 - Reusable artifacts for building applications on top of the Akka platform following CQRS/DDDD-based approach.
-* [Ahoo-Wang/Wow](https://github.com/Ahoo-Wang/Wow) ⭐ 305 | 🐛 39 | 🌐 Kotlin | 📅 2026-11-28 - A Modern Reactive CQRS Architecture Microservice development framework based on DDD and EventSourcing.
+* [Ahoo-Wang/Wow](https://github.com/Ahoo-Wang/Wow) ⭐ 305 | 🐛 47 | 🌐 Kotlin | 📅 2026-11-30 - A Modern Reactive CQRS Architecture Microservice development framework based on DDD and EventSourcing.
 * [JESA](https://github.com/yreynhout/JESA) ⭐ 13 | 🐛 3 | 🌐 Java | 📅 2016-07-26 -  Event sourced aggregates for Java.
 * [Pure Assert](https://github.com/sympol/pure-assert) ⭐ 4 | 🐛 0 | 🌐 Java | 📅 2026-07-18 - A lightweight, zero-dependency Java library for expressive pure input assertions and domain invariants.
 * [Apache Isis](https://isis.apache.org/index.html) - Apache Isis is a framework for rapidly developing domain-driven apps in Java.
@@ -455,4 +455,4 @@ To the extent possible under law, [Nick Chamberlain](https://buildplease.com) ha
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

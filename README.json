@@ -122,7 +122,7 @@
             "open_issues": 9,
             "owner": "ddd-crew",
             "repo": "context-mapping",
-            "stars": 1884,
+            "stars": 1885,
             "topics": [
               "domain-driven-design"
             ]
@@ -250,7 +250,7 @@
                 "open_issues": 29,
                 "owner": "ThreeDotsLabs",
                 "repo": "wild-workouts-go-ddd-example",
-                "stars": 6511,
+                "stars": 6510,
                 "topics": [
                   "clean-architecture",
                   "cqrs",
@@ -302,11 +302,11 @@
                 "id": 677511480,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-25T08:34:15Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-01T08:30:18Z",
+                "open_issues": 9,
                 "owner": "sklinkert",
                 "repo": "go-ddd",
-                "stars": 828,
+                "stars": 829,
                 "topics": [
                   "architecture",
                   "clean-architecture",
@@ -494,7 +494,7 @@
                 "open_issues": 68,
                 "owner": "kgrzybek",
                 "repo": "modular-monolith-with-ddd",
-                "stars": 14161,
+                "stars": 14167,
                 "topics": [
                   "architecture",
                   "clean-architecture",
@@ -709,7 +709,7 @@
                 "open_issues": 0,
                 "owner": "AdaptiveConsulting",
                 "repo": "ReactiveTraderCloud",
-                "stars": 1856,
+                "stars": 1857,
                 "topics": [
                   "credit",
                   "finance",
@@ -1537,8 +1537,8 @@
                 "id": 732572899,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T20:57:16Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T04:02:40Z",
+                "open_issues": 1,
                 "owner": "osbytes",
                 "repo": "txob",
                 "stars": 4,
@@ -1585,7 +1585,7 @@
                 "open_issues": 18,
                 "owner": "ddd-by-examples",
                 "repo": "library",
-                "stars": 6076,
+                "stars": 6078,
                 "topics": [
                   "aggregate",
                   "aggregate-root",
@@ -1681,7 +1681,7 @@
                 "id": 93197679,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-23T07:12:17Z",
+                "last_commit": "2026-11-30T07:17:43Z",
                 "open_issues": 6,
                 "owner": "andreschaffer",
                 "repo": "event-sourcing-cqrs-examples",
@@ -2169,7 +2169,7 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-02T19:13:27Z",
-                "open_issues": 132,
+                "open_issues": 133,
                 "owner": "onsi",
                 "repo": "ginkgo",
                 "stars": 9085,
@@ -2228,7 +2228,7 @@
                 "open_issues": 95,
                 "owner": "cucumber",
                 "repo": "godog",
-                "stars": 2693,
+                "stars": 2691,
                 "topics": [
                   "functional-testing",
                   "gherkin",
@@ -2289,7 +2289,7 @@
                 "open_issues": 0,
                 "owner": "LuckyPennySoftware",
                 "repo": "MediatR",
-                "stars": 11851,
+                "stars": 11849,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -2338,7 +2338,7 @@
                 "id": 44125268,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-29T21:30:59Z",
+                "last_commit": "2026-12-01T03:17:35Z",
                 "open_issues": 11,
                 "owner": "JasperFx",
                 "repo": "marten",
@@ -2409,8 +2409,8 @@
                 "id": 1056713,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T00:09:57Z",
-                "open_issues": 291,
+                "last_commit": "2026-11-30T12:41:59Z",
+                "open_issues": 290,
                 "owner": "Particular",
                 "repo": "NServiceBus",
                 "stars": 2168,
@@ -2435,11 +2435,11 @@
                 "id": 738338,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-18T14:16:57Z",
-                "open_issues": 21,
+                "last_commit": "2026-11-30T15:15:14Z",
+                "open_issues": 25,
                 "owner": "NEventStore",
                 "repo": "NEventStore",
-                "stars": 1613,
+                "stars": 1614,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:54:50.757Z"
@@ -2736,7 +2736,7 @@
                 "open_issues": 12,
                 "owner": "lucabriguglia",
                 "repo": "Memoria",
-                "stars": 28,
+                "stars": 29,
                 "topics": [
                   "cqrs",
                   "ddd",
@@ -3052,7 +3052,7 @@
                 "open_issues": 18,
                 "owner": "talyssonoc",
                 "repo": "node-api-boilerplate",
-                "stars": 3357,
+                "stars": 3356,
                 "topics": [
                   "boilerplate",
                   "clean-architecture",
@@ -3251,8 +3251,8 @@
                 "id": 628167080,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T00:43:21Z",
-                "open_issues": 47,
+                "last_commit": "2026-12-01T08:37:15Z",
+                "open_issues": 129,
                 "owner": "Ahoo-Wang",
                 "repo": "Wow",
                 "stars": 305,
@@ -3473,7 +3473,7 @@
             "open_issues": 26,
             "owner": "WPS",
             "repo": "egon.io",
-            "stars": 840,
+            "stars": 841,
             "topics": [
               "business-process",
               "collaborative-modeling",
@@ -3516,7 +3516,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:47:15.584Z",
+    "last_updated": "2026-12-01T08:43:55.023Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources",
@@ -3528,7 +3528,7 @@
       "open_issues": 8,
       "owner": "heynickc",
       "repo": "awesome-ddd",
-      "stars": 12433,
+      "stars": 12435,
       "topics": [
         "awesome",
         "awesome-list",
